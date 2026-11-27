@@ -1,0 +1,10 @@
+{
+  "name": "multitask-youtube-agent",
+  "version": "1.0.0",
+  "description": "A question-driven YouTube agent that sets up and runs any channel from zero, bundled with 13 production skills for animation, motion, 3D, image-to-motion and UI walkthrough videos.",
+  "author": { "name": "mrthnn77-collab", "url": "https://github.com/mrthnn77-collab" },
+  "homepage": "https://github.com/mrthnn77-collab/Multitask-Youtube-Agent",
+  "repository": "https://github.com/mrthnn77-collab/Multitask-Youtube-Agent",
+  "license": "MIT (agent) + see THIRD_PARTY.md",
+  "keywords": ["youtube", "agent", "shorts", "video", "content", "remotion", "animation", "threejs"]
+}

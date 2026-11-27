@@ -1,0 +1,11 @@
+{
+  "name": "multitask-youtube-agent",
+  "owner": { "name": "mrthnn77-collab" },
+  "plugins": [
+    {
+      "name": "multitask-youtube-agent",
+      "source": "./",
+      "description": "YouTube channel agent + 13 video production skills."
+    }
+  ]
+}
